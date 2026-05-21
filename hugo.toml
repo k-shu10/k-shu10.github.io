@@ -1,4 +1,4 @@
-baseurl = "http://www.example.com"
+baseurl = "https://k-shu10.github.io/"
 title = "ShumaKozawa"
 theme = "hugo-coder"
 languagecode = "en"
