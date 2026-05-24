@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on ShumaKozawa</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on ShumaKozawa</description>
+    <generator>Hugo</generator>
+    <language>ja</language>
+    <lastBuildDate>Fri, 22 May 2026 09:55:00 +0900</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>初めてのブログ記事</title>
+      <link>http://localhost:1313/posts/first-post/</link>
+      <pubDate>Fri, 22 May 2026 09:55:00 +0900</pubDate>
+      <guid>http://localhost:1313/posts/first-post/</guid>
+      <description>&lt;h1 id=&#34;ブログをはじめました&#34;&gt;&#xA;  ブログをはじめました&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#%e3%83%96%e3%83%ad%e3%82%b0%e3%82%92%e3%81%af%e3%81%98%e3%82%81%e3%81%be%e3%81%97%e3%81%9f&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;見出しへのリンク&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;見出しへのリンク&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h1&gt;&#xA;&lt;p&gt;これからここに技術記事や日々の記録などを書いていきます。&#xA;（このファイル &lt;code&gt;content/posts/first-post.md&lt;/code&gt; を編集したり、同じ &lt;code&gt;posts&lt;/code&gt; フォルダに新しいファイルを追加することでブログ記事が増えていきます）&lt;/p&gt;&#xA;&lt;h2 id=&#34;見出し&#34;&gt;&#xA;  見出し&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#%e8%a6%8b%e5%87%ba%e3%81%97&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;見出しへのリンク&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;見出しへのリンク&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;マークダウン記法を使ってリストを書くことができます。&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;太字&lt;/strong&gt;や &lt;em&gt;斜体&lt;/em&gt; も使えます。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#e6edf3;background-color:#0d1117;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#8b949e;font-style:italic&#34;&gt;# コードブロックもこのように書くことができます&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;print(&lt;span style=&#34;color:#a5d6ff&#34;&gt;&amp;#34;Hello, Hugo!&amp;#34;&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+  </channel>
+</rss>
