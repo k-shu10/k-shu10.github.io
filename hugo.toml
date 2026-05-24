@@ -1,6 +1,7 @@
 baseurl = "https://k-shu10.github.io/"
 title = "ShumaKozawa"
 theme = "hugo-coder"
+
 languagecode = "ja"
 defaultcontentlanguage = "ja"
 
@@ -9,8 +10,10 @@ defaultcontentlanguage = "ja"
 pagerSize = 20
 
 [services]
-[services.disqus]
-shortname = "yourdiscussshortname"
+  [services.googleAnalytics]
+    id = "G-BZ218NP9R5"
+  [services.disqus]
+    shortname = "yourdiscussshortname"
 
 [markup.highlight]
 style = "github-dark"
